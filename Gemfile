@@ -48,4 +48,4 @@ group :development, :test do
   gem 'rspec-rails'
 end
 
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
